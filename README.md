@@ -97,12 +97,14 @@ This repo is already prepared for GitHub Pages SPA deployment:
 - `public/404.html` writes the original deep-link and redirects to the SPA entry with a query fallback
 - `src/routing.js` restores the intended route inside the app, so refresh/404 recovery does not fall back to the English hub
 - `public/.nojekyll` keeps Pages from stripping static files
+- `public/sitemap.xml` and `public/robots.txt` provide the exact GSC submission path for the 3 launch URLs
 
 Recommended deployment path:
 1. Push this repo to GitHub.
-2. In GitHub, enable Pages and choose `GitHub Actions` as the source.
-3. Push to `main`.
+2. Enable Pages for the repo and set the build type to `GitHub Actions`.
+3. Push to `main` or trigger the included workflow manually.
 4. The included workflow runs test + Pages build and deploys `dist/`.
+5. Verify the live Pages root plus the 3 target paths in a real browser.
 
 Expected site URL pattern:
 - `https://<github-username>.github.io/pdf-study-prompt-generator/`
