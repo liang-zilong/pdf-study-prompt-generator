@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Turn pasted PDF text into reusable study prompts for summaries, flashcards, review questions, and literature notes." />
+    <title>PDF Study Prompt Generator</title>
+    <script>
+      (function restoreGithubPagesDeepLink() {
+        const query = new URLSearchParams(location.search);
+        const queryTarget = query.get('p');
+        const storageTarget = sessionStorage.getItem('redirect');
+        const rawTarget = queryTarget ? decodeURIComponent(queryTarget) : storageTarget;
+
+        if (!rawTarget) {
+          return;
+        }
+
+        const url = new URL(rawTarget, location.origin);
+        sessionStorage.removeItem('redirect');
+
+        if (queryTarget) {
+          history.replaceState(null, '', `${url.pathname}${url.search}${url.hash}`);
+          return;
+        }
+
+        history.replaceState(null, '', `${url.pathname}${url.search}${url.hash}`);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

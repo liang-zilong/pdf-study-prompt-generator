@@ -1,0 +1,14 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Redirecting…</title>
+    <script>
+      const path = `${location.pathname}${location.search}${location.hash}`;
+      sessionStorage.setItem('redirect', path);
+      const repoRoot = '/pdf-study-prompt-generator/';
+      location.replace(`${repoRoot}?p=${encodeURIComponent(path)}`);
+    </script>
+  </head>
+  <body></body>
+</html>
